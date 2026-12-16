@@ -1,14 +1,21 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072FF,100:00C9A7&height=200&section=header&text=Aditya%20Saxena&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Data%20%26%20AI%20Professional&descSize=18&descAlignY=60" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Aditya%20Saxena&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Data%20Science%20%7C%20Gen%20AI%20%7C%20Cloud%20Analytics&descAlignY=55&descSize=16" width="100%"/>
 
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=1000&color=00C9A7&center=true&vCenter=true&width=520&height=45&lines=Data+Science;GenAI;Cloud+Analytics" alt="Typing SVG" />
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=6AD3F7&center=true&vCenter=true&multiline=false&width=600&lines=Turning+Data+into+Business+Impact+%F0%9F%9A%80;4%2B+Years+%7C+ML+%7C+Gen+AI+%7C+Cloud+%E2%98%81%EF%B8%8F;Retail+%7C+BFSI+%7C+E-commerce+%7C+EdTech;Building+Pipelines+that+Actually+Matter+%E2%9A%99%EF%B8%8F" alt="Typing SVG" />
+  </a>
+</div>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=aadi-47v&color=0072FF&style=for-the-badge&label=PROFILE+VIEWS" />
-
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=aadi-47v&color=6AD3F7&style=for-the-badge&label=VISITORS" />&nbsp;
+  <a href="https://www.linkedin.com/in/aadi-47v"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>&nbsp;
+  <a href="https://saksham-mishra24.github.io/Saksham_portfolio"><img src="https://img.shields.io/badge/Portfolio-Visit-6AD3F7?style=for-the-badge&logo=vercel&logoColor=white" /></a>&nbsp;
+  <a href="https://medium.com"><img src="https://img.shields.io/badge/Medium-Follow-black?style=for-the-badge&logo=medium" /></a>
 </div>
+
+<br/>
 
 ---
 
